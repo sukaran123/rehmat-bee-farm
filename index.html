@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Rehmat Bee Farm — Homemade Pickles & Pure Natural Honey</title>
+<meta name="description" content="Rehmat Bee Farm crafts small-batch homemade Indian pickles and pure, raw natural honey — traditional recipes, no shortcuts, delivered fresh to your table." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+<!-- ============ Scroll progress ============ -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ============ Announcement bar ============ -->
+<div class="announce">
+  <div class="announce__track">
+    <span>Free Delivery on Orders Above ₹999 &nbsp;•&nbsp; 100% Natural &amp; Homemade &nbsp;•&nbsp; Small Batch, Made Fresh Weekly &nbsp;•&nbsp; No Preservatives, No Shortcuts &nbsp;•&nbsp;</span>
+    <span aria-hidden="true">Free Delivery on Orders Above ₹999 &nbsp;•&nbsp; 100% Natural &amp; Homemade &nbsp;•&nbsp; Small Batch, Made Fresh Weekly &nbsp;•&nbsp; No Preservatives, No Shortcuts &nbsp;•&nbsp;</span>
+  </div>
+</div>
+
+<!-- ============ Navbar ============ -->
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#home" class="brand">
+      <span class="brand__mark">R</span>
+      <span class="brand__text">Rehmat<em>Bee Farm</em></span>
+    </a>
+
+    <nav class="nav__links" id="navLinks" aria-label="Main">
+      <a href="#home" class="navlink is-active">Home</a>
+      <a href="#story" class="navlink">Our Story</a>
+      <a href="#pickles" class="navlink">Pickles</a>
+      <a href="#honey" class="navlink">Honey</a>
+      <a href="#why" class="navlink">Why Choose Us</a>
+      <a href="#testimonials" class="navlink">Testimonials</a>
+      <a href="#contact" class="navlink">Contact</a>
+    </nav>
+
+    <div class="nav__actions">
+      <button class="cart" id="cartBtn" aria-label="Cart">
+        <span class="cart__icon">🧺</span>
+        <span class="cart__count" id="cartCount">0</span>
+      </button>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ============ Hero ============ -->
+<section class="hero" id="home">
+  <div class="blob blob--1" data-parallax="0.12"></div>
+  <div class="blob blob--2" data-parallax="-0.08"></div>
+  <img class="hero__bg" src="./images/hero.jpg" alt="Jars of homemade Indian pickles and pure natural honey on a wooden table" width="1920" height="1080" data-parallax="0.05" />
+  <div class="float float--leaf" data-parallax="0.1">🌿</div>
+  <div class="float float--chilli" data-parallax="-0.12">🌶️</div>
+  <span class="seed seed--1"></span><span class="seed seed--2"></span>
+  <span class="seed seed--3"></span><span class="seed seed--4"></span>
+
+  <div class="container hero__inner">
+    <p class="eyebrow reveal">Since 1998 • Small Batch • Homemade in Nagpur</p>
+    <h1 class="hero__title reveal" data-reveal-text>Taste the Tradition. Enjoy the Purity.</h1>
+    <p class="hero__sub reveal">From carefully crafted homemade pickles bursting with authentic flavors to pure,
+      natural honey sourced with care — we bring nature's goodness directly to your table.</p>
+    <div class="hero__cta reveal">
+      <a href="#pickles" class="btn btn--primary magnetic">Explore Pickles</a>
+      <a href="#honey" class="btn btn--ghost magnetic">Shop Pure Honey</a>
+    </div>
+    <ul class="hero__trust reveal">
+      <li>🌿 No Preservatives</li><li>🏡 Homemade Recipes</li><li>🚚 Fresh Weekly Dispatch</li>
+    </ul>
+  </div>
+  <div class="hero__wave" aria-hidden="true"></div>
+</section>
+
+<!-- ============ Featured pickles ============ -->
+<section class="section" id="pickles">
+  <div class="container">
+    <header class="sec-head reveal">
+      <p class="eyebrow">Sun-Cured Achar</p>
+      <h2>Homemade Pickles, Just Like Maa's</h2>
+      <p class="sec-head__sub">Hand-cut produce, cold-pressed mustard oil and stone-ground masala — matured in ceramic jars, never rushed.</p>
+    </header>
+    <div class="grid grid--4" id="pickleGrid"></div>
+  </div>
+</section>
+
+<!-- ============ Featured honey ============ -->
+<section class="section section--tint" id="honey">
+  <div class="container">
+    <header class="sec-head reveal">
+      <p class="eyebrow">Raw &amp; Unheated</p>
+      <h2>Pure Natural Honey</h2>
+      <p class="sec-head__sub">Collected by partner beekeepers across forests and highlands. Filtered, never processed — so the pollen and enzymes stay alive.</p>
+    </header>
+    <div class="grid grid--4" id="honeyGrid"></div>
+  </div>
+</section>
+
+<!-- ============ Our story ============ -->
+<section class="section" id="story">
+  <div class="container split">
+    <div class="split__media reveal">
+      <figure class="photo photo--story"><img src="./images/story-kitchen.jpg" alt="Hands mixing spices into raw mango pieces in a traditional Indian kitchen" loading="lazy" /></figure>
+      <figure class="photo photo--story-2"><img src="./images/honeycomb.jpg" alt="Beekeeper holding a honeycomb frame dripping raw honey" loading="lazy" /></figure>
+      <div class="badge-float">27 years of<strong>family recipes</strong></div>
+    </div>
+    <div class="split__body">
+      <p class="eyebrow reveal">Our Story</p>
+      <h2 class="reveal">Made with Tradition, Packed with Love</h2>
+      <p class="reveal">Rehmat Bee Farm began in a small Nagpur kitchen, where Aai's mango achar was the reason
+        neighbours knocked every summer. Three decades later we still follow the same handwritten recipes —
+        raw mangoes sliced by hand, spices roasted in iron kadhai, jars sun-cured on the terrace for fourteen days.</p>
+      <p class="reveal">Nothing is mass produced. No artificial colour, no synthetic vinegar, no added preservatives.
+        Our honey travels straight from beekeeper to jar, and every batch is lab-tested for purity before it reaches you.</p>
+      <div class="stats" id="stats">
+        <div class="stat reveal"><b><span class="counter" data-to="100">0</span>%</b><span>Natural Ingredients</span></div>
+        <div class="stat reveal"><b><span class="counter" data-to="5000">0</span>+</b><span>Happy Customers</span></div>
+        <div class="stat reveal"><b><span class="counter" data-to="32">0</span></b><span>Traditional Recipes</span></div>
+        <div class="stat reveal"><b><span class="counter" data-to="7">0</span> days</b><span>Freshly Prepared</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Why choose us ============ -->
+<section class="section section--tint" id="why">
+  <div class="container">
+    <header class="sec-head reveal">
+      <p class="eyebrow">Why Choose Us</p>
+      <h2>Goodness You Can Actually Taste</h2>
+    </header>
+    <div class="grid grid--4 stagger">
+      <article class="feature reveal"><span class="feature__ico">🌿</span><h3>100% Natural</h3><p>Made with carefully selected natural ingredients — nothing artificial ever enters our kitchen.</p></article>
+      <article class="feature reveal"><span class="feature__ico">🏡</span><h3>Homemade Goodness</h3><p>Prepared with traditional recipes and authentic flavors, in small batches by hand.</p></article>
+      <article class="feature reveal"><span class="feature__ico">🍯</span><h3>Pure Honey</h3><p>Naturally sourced, unheated, and carefully packed to protect its raw character.</p></article>
+      <article class="feature reveal"><span class="feature__ico">❤️</span><h3>Made with Care</h3><p>Hygienic prep, sealed glass jars and quality checks on every single batch we dispatch.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Interactive showcase ============ -->
+<section class="section showcase" id="showcase">
+  <div class="container">
+    <header class="sec-head reveal">
+      <p class="eyebrow">Explore</p>
+      <h2>Two Crafts, One Promise</h2>
+    </header>
+    <div class="switcher reveal" role="tablist">
+      <button class="switcher__btn is-active" data-panel="pickle" role="tab">🥭 Pickles</button>
+      <button class="switcher__btn" data-panel="honeyp" role="tab">🍯 Honey</button>
+      <span class="switcher__pill" id="switchPill"></span>
+    </div>
+
+    <div class="panel is-active" id="panel-pickle">
+      <figure class="panel__art"><img src="./images/spices.jpg" alt="Indian pickle spices in bowls with a stone mortar and mustard oil" loading="lazy" /></figure>
+      <div class="panel__body">
+        <h3>Spice, Sun and Patience</h3>
+        <p>Every jar starts with produce bought at dawn. Mustard seeds, fenugreek, kalonji, saunf and Guntur chilli
+          are dry-roasted and stone-ground the same morning, then folded into cold-pressed mustard oil.</p>
+        <ul class="ticks">
+          <li>Hand-cut raw mango, lemon and green chilli</li>
+          <li>Stone-ground masala, roasted fresh daily</li>
+          <li>14-day terrace sun-curing for deep flavour</li>
+          <li>Zero vinegar, zero synthetic preservatives</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="panel" id="panel-honeyp">
+      <figure class="panel__art"><img src="./images/honeycomb.jpg" alt="Golden honeycomb dripping raw honey" loading="lazy" /></figure>
+      <div class="panel__body">
+        <h3>Straight From the Hive</h3>
+        <p>We work with 40+ beekeeper families across the Satpura forests, Nilgiri highlands and Kashmir valleys.
+          Honey is cold-extracted, mesh-filtered and bottled — never heated above hive temperature.</p>
+        <ul class="ticks">
+          <li>Raw, unpasteurised and unblended</li>
+          <li>NMR &amp; moisture tested for every batch</li>
+          <li>Natural crystallisation — a sign of purity</li>
+          <li>No added sugar syrup, ever</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Process ============ -->
+<section class="section section--tint" id="process">
+  <div class="container">
+    <header class="sec-head reveal">
+      <p class="eyebrow">Our Process</p>
+      <h2>From Nature to Your Table</h2>
+    </header>
+    <div class="timeline">
+      <h3 class="timeline__title reveal">Pickles</h3>
+      <ol class="steps stagger">
+        <li class="step reveal"><span class="step__n">01</span><h4>Fresh Ingredients</h4><p>Sourced from local farms at sunrise, sorted and hand-cut.</p></li>
+        <li class="step reveal"><span class="step__n">02</span><h4>Traditional Preparation</h4><p>Roasted masala, mustard oil, and a fortnight of sun-curing.</p></li>
+        <li class="step reveal"><span class="step__n">03</span><h4>Carefully Packed</h4><p>Sealed in sterilised glass jars with tamper-proof lids.</p></li>
+        <li class="step reveal"><span class="step__n">04</span><h4>Delivered Fresh</h4><p>Dispatched within 48 hours of packing, pan-India.</p></li>
+      </ol>
+      <h3 class="timeline__title reveal">Honey</h3>
+      <ol class="steps stagger">
+        <li class="step reveal"><span class="step__n">01</span><h4>Naturally Sourced</h4><p>Cold-extracted by partner beekeepers, hive-fresh.</p></li>
+        <li class="step reveal"><span class="step__n">02</span><h4>Carefully Filtered</h4><p>Mesh-filtered only — pollen and enzymes intact.</p></li>
+        <li class="step reveal"><span class="step__n">03</span><h4>Quality Checked</h4><p>NMR, moisture and purity tests on every batch.</p></li>
+        <li class="step reveal"><span class="step__n">04</span><h4>Packed with Purity</h4><p>Filled into amber glass jars, sealed the same day.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Testimonials ============ -->
+<section class="section" id="testimonials">
+  <div class="container">
+    <header class="sec-head reveal">
+      <p class="eyebrow">Testimonials</p>
+      <h2>5,000+ Kitchens Already Trust Us</h2>
+    </header>
+    <div class="carousel reveal" id="carousel">
+      <button class="carousel__arrow carousel__arrow--prev" id="tPrev" aria-label="Previous">‹</button>
+      <div class="carousel__viewport"><div class="carousel__track" id="tTrack"></div></div>
+      <button class="carousel__arrow carousel__arrow--next" id="tNext" aria-label="Next">›</button>
+      <div class="carousel__dots" id="tDots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Special offer ============ -->
+<section class="offer" id="offer">
+  <div class="drip" aria-hidden="true"></div>
+  <span class="float float--spice s1">🌶️</span><span class="float float--spice s2">🌿</span><span class="float float--spice s3">🥭</span>
+  <div class="container offer__inner reveal">
+    <h2>Taste the Goodness of Tradition!</h2>
+    <p>Get <strong>15% OFF</strong> on your first order. Use code <span class="code">REHMAT15</span> at checkout.</p>
+    <a href="#pickles" class="btn btn--dark magnetic">Shop Now</a>
+  </div>
+</section>
+
+<!-- ============ Gallery ============ -->
+<section class="section" id="gallery">
+  <div class="container">
+    <header class="sec-head reveal">
+      <p class="eyebrow">@rehmatbeefarm</p>
+      <h2>From Our Kitchen &amp; Hives</h2>
+    </header>
+    <div class="gallery stagger" id="galleryGrid"></div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section section--tint" id="faq">
+  <div class="container container--narrow">
+    <header class="sec-head reveal">
+      <p class="eyebrow">FAQ</p>
+      <h2>Everything You Wanted to Ask</h2>
+    </header>
+    <div class="acc" id="acc"></div>
+  </div>
+</section>
+
+<!-- ============ Contact ============ -->
+<section class="section" id="contact">
+  <div class="container split split--contact">
+    <div class="split__body">
+      <p class="eyebrow reveal">Contact</p>
+      <h2 class="reveal">Let's Talk Pickles &amp; Honey</h2>
+      <p class="reveal">Bulk orders, gifting hampers, or just a question about storage — we reply within one working day.</p>
+      <ul class="contact-list reveal">
+        <li><span>✉️</span><div><b>Email</b><a href="mailto:hello@rehmatbeefarm.in">hello@rehmatbeefarm.in</a></div></li>
+        <li><span>📞</span><div><b>Phone</b><a href="tel:+919812345670">+91 98123 45670</a></div></li>
+        <li><span>📍</span><div><b>Location</b>14, Gokul Peth, Dharampeth, Nagpur 440010</div></li>
+      </ul>
+      <a class="btn btn--wa magnetic reveal" href="https://wa.me/919812345670" target="_blank" rel="noopener">💬 Chat on WhatsApp</a>
+    </div>
+
+    <form class="form reveal" id="contactForm" novalidate>
+      <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" placeholder="Priya Sharma" /><small></small></div>
+      <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="priya@example.com" /><small></small></div>
+      <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" placeholder="98765 43210" /><small></small></div>
+      <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="I'd like a Diwali hamper of 6 jars…"></textarea><small></small></div>
+      <button class="btn btn--primary btn--full magnetic" type="submit">Send Message</button>
+      <p class="form__ok" id="formOk">Thank you! Your message is on its way. 🌿</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- ============ Footer ============ -->
+<footer class="footer">
+  <div class="footer__vine" aria-hidden="true"><span>🌿</span><span>🍯</span><span>🌶️</span><span>🥭</span><span>🌿</span></div>
+  <div class="container footer__grid">
+    <div>
+      <a href="#home" class="brand brand--light"><span class="brand__mark">R</span><span class="brand__text">Rehmat<em>Bee Farm</em></span></a>
+      <p class="footer__desc">Homemade Indian pickles and raw natural honey, made in small batches with family recipes since 1998. Pure ingredients, honest labels, fresh dispatch.</p>
+    </div>
+    <div><h4>Quick Links</h4><ul><li><a href="#home">Home</a></li><li><a href="#story">Our Story</a></li><li><a href="#why">Why Choose Us</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+    <div><h4>Products</h4><ul><li><a href="#pickles">Mango Pickle</a></li><li><a href="#pickles">Punjabi Mixed</a></li><li><a href="#honey">Wild Forest Honey</a></li><li><a href="#honey">Mountain Honey</a></li></ul></div>
+    <div><h4>Get in Touch</h4><ul>
+      <li><a href="mailto:hello@rehmatbeefarm.in">hello@rehmatbeefarm.in</a></li>
+      <li><a href="tel:+919812345670">+91 98123 45670</a></li>
+      <li>Nagpur, Maharashtra</li></ul>
+      <div class="socials"><a href="#" aria-label="Instagram">◎</a><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="X">✕</a><a href="#" aria-label="YouTube">▶</a></div>
+    </div>
+  </div>
+  <div class="container footer__bar"><p>© <span id="year">2026</span> Rehmat Bee Farm. All rights reserved.</p><p>Made with tradition in Nagpur, India.</p></div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="Back to top">↑</button>
+<div class="toast" id="toast"></div>
+
+<script src="./script.js"></script>
+</body>
+</html>
